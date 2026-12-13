@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elyes Nail Art Studio | Reviews &amp; FAQ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Elyes Nail Art Studio</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Nail Designs</a>
+        <a href="reviews.html" class="active">Reviews &amp; FAQ</a>
+        <a href="contact.html">Booking &amp; Location</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Client Reviews</h1>
+    <p class="section-subtitle">What our guests say about their studio experience in Tuzla.</p>
+
+    <section class="grid-3">
+      <article class="card">
+        <div class="card-body">
+          <div class="review-stars">★★★★★</div>
+          <p>"Loved my Rose Cat-Eye &amp; Tulip set! The studio feels cozy and calm, and the finish lasted cleanly for weeks."</p>
+          <span class="review-author">— Zeynep K.</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <div class="review-stars">★★★★★</div>
+          <p>"I booked Classic French &amp; Crystal for a special event. Every detail was neat and the timing was right on schedule."</p>
+          <span class="review-author">— Melis A.</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <div class="review-stars">★★★★★</div>
+          <p>"Super friendly service in Tuzla, clear pricing upfront, and the 3D Bow &amp; Pearl design got so many compliments."</p>
+          <span class="review-author">— İrem T.</span>
+        </div>
+      </article>
+    </section>
+
+    <h2 class="section-title">Frequently Asked Questions (FAQ)</h2>
+    <p class="section-subtitle">Click a question to expand the answer.</p>
+
+    <section class="faq-list">
+      <div class="faq-item open">
+        <button type="button" class="faq-question">
+          <span>How long does a typical appointment take?</span>
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Most sets take between 1 hour 20 minutes and 2 hours depending on nail length, shaping, and detailed 3D or hand-painted art.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question">
+          <span>Do I need to book in advance?</span>
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Yes, appointments are scheduled in advance through our Booking &amp; Location page or by calling 0555 555 55 55.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question">
+          <span>Can I bring my own reference photo or customize a design?</span>
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Of course! You can share your preferred design name or style notes when submitting your appointment request.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question">
+          <span>Where is the studio located?</span>
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Elyes Nail Art Studio is located in Tuzla, Istanbul. Check the Booking &amp; Location page for map access and contact details.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Elyes Nail Art Studio • Tuzla, Istanbul</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        item.classList.toggle('open');
+        const icon = btn.querySelector('span:last-child');
+        icon.textContent = item.classList.contains('open') ? '−' : '+';
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elyes Nail Art Studio | Booking &amp; Location</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Elyes Nail Art Studio</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Nail Designs</a>
+        <a href="reviews.html">Reviews &amp; FAQ</a>
+        <a href="contact.html" class="active">Booking &amp; Location</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Booking &amp; Location</h1>
+
+    <section class="grid-2">
+      <div class="info-box">
+        <h2>Request an Appointment</h2>
+        <form id="bookingForm">
+          <div>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+
+          <div>
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="05xx xxx xx xx" required>
+          </div>
+
+          <div>
+            <label for="design">Preferred Nail Design</label>
+            <select id="design" name="design">
+              <option value="Classic French & Crystal">Classic French &amp; Crystal (1h 30m • 950 TL)</option>
+              <option value="Marble, Gold & Hearts">Marble, Gold &amp; Hearts (1h 45m • 1.150 TL)</option>
+              <option value="Pearl French & Dots">Pearl French &amp; Dots (1h 40m • 1.050 TL)</option>
+              <option value="Blush Polka Dots">Blush Polka Dots (1h 20m • 850 TL)</option>
+              <option value="Floral French Square">Floral French Square (1h 50m • 1.200 TL)</option>
+              <option value="Baby Pink Botanical">Baby Pink Botanical (1h 40m • 1.100 TL)</option>
+              <option value="Silver Glitter Arch">Silver Glitter Arch (1h 25m • 900 TL)</option>
+              <option value="Rose Cat-Eye & Tulip">Rose Cat-Eye &amp; Tulip (1h 45m • 1.100 TL)</option>
+              <option value="3D Bow & Pearl">3D Bow &amp; Pearl (2h 00m • 1.250 TL)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="notes">Preferred Date, Time or Notes</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Share preferred day, hour, or length notes..."></textarea>
+          </div>
+
+          <button type="submit" class="btn">Send Booking Request</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="info-box">
+        <h2>Studio Details &amp; Tuzla Location</h2>
+        <ul class="info-list">
+          <li><strong>Studio Name:</strong> Elyes Nail Art Studio</li>
+          <li><strong>Phone:</strong> 0555 555 55 55</li>
+          <li><strong>District:</strong> Tuzla, Istanbul</li>
+          <li><strong>Hours:</strong> Daily, by appointment</li>
+        </ul>
+        <a href="https://www.google.com/maps/search/?api=1&query=Tuzla+Istanbul" target="_blank" rel="noopener" class="btn">Open Tuzla on Google Maps</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Elyes Nail Art Studio • Tuzla, Istanbul</p>
+  </footer>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const selectedDesign = params.get('design');
+    const designSelect = document.getElementById('design');
+    if (selectedDesign) {
+      for (const option of designSelect.options) {
+        if (option.value === selectedDesign) {
+          option.selected = true;
+          break;
+        }
+      }
+    }
+
+    document.getElementById('bookingForm').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('formStatus').textContent =
+        'Booking request noted for "' + designSelect.value + '". We will reach out via 0555 555 55 55.';
+    });
+  </script>
+</body>
+</html>

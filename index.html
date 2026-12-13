@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elyes Nail Art Studio | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Elyes Nail Art Studio</a>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="gallery.html">Nail Designs</a>
+        <a href="reviews.html">Reviews &amp; FAQ</a>
+        <a href="contact.html">Booking &amp; Location</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="tagline">Tuzla, Istanbul • Soft &amp; Chic Nail Art</span>
+      <h1>Welcome to Elyes Nail Art Studio</h1>
+      <p>
+        Click any nail design to view details, duration, and pricing, check client reviews and FAQs,
+        or book your appointment in Tuzla, Istanbul.
+      </p>
+      <a href="contact.html" class="btn">Book an Appointment</a>
+    </section>
+
+    <h2 class="section-title">Featured Nail Sets</h2>
+    <p class="section-subtitle">Click a card to inspect the design, estimated duration, and price.</p>
+
+    <section class="grid-3">
+      <article class="card clickable-card"
+        data-title="Classic French & Crystal"
+        data-duration="Approx. 1h 30m"
+        data-price="950 TL"
+        data-img="tirnak-islemleri-kapak.webp"
+        data-desc="Timeless white French tips on a soft sheer base with a sparkling crystal accent.">
+        <img src="tirnak-islemleri-kapak.webp" alt="Classic French and Crystal Accent Nails">
+        <div class="card-body">
+          <h3>Classic French &amp; Crystal</h3>
+          <div class="meta-row">
+            <span>⏱ 1h 30m</span>
+            <span class="price-tag">950 TL</span>
+          </div>
+          <p>Timeless white French tips on a soft sheer base with a sparkling crystal accent.</p>
+          <span class="card-hint">Click for details →</span>
+        </div>
+      </article>
+
+      <article class="card clickable-card"
+        data-title="Rose Cat-Eye & Tulip"
+        data-duration="Approx. 1h 45m"
+        data-price="1.100 TL"
+        data-img="Pink-cat-eye-nails-with-accent-tulip-art.webp"
+        data-desc="Luminous rose cat-eye finish paired with delicate floral and fine gold line art.">
+        <img src="Pink-cat-eye-nails-with-accent-tulip-art.webp" alt="Rose Cat-Eye and Gold Tulip Nail Art">
+        <div class="card-body">
+          <h3>Rose Cat-Eye &amp; Tulip</h3>
+          <div class="meta-row">
+            <span>⏱ 1h 45m</span>
+            <span class="price-tag">1.100 TL</span>
+          </div>
+          <p>Luminous rose cat-eye finish paired with delicate floral and fine gold line art.</p>
+          <span class="card-hint">Click for details →</span>
+        </div>
+      </article>
+
+      <article class="card clickable-card"
+        data-title="3D Bow & Pearl"
+        data-duration="Approx. 2h 00m"
+        data-price="1.250 TL"
+        data-img="71oceOA+TLL._AC_UF1000,1000_QL80_.jpg"
+        data-desc="Playful sculpted white bows and dainty pearl details for a sweet, chic look.">
+        <img src="71oceOA+TLL._AC_UF1000,1000_QL80_.jpg" alt="3D White Bow and Pearl Nail Design">
+        <div class="card-body">
+          <h3>3D Bow &amp; Pearl</h3>
+          <div class="meta-row">
+            <span>⏱ 2h 00m</span>
+            <span class="price-tag">1.250 TL</span>
+          </div>
+          <p>Playful sculpted white bows and dainty pearl details for a sweet, chic look.</p>
+          <span class="card-hint">Click for details →</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid-2">
+      <div class="info-box">
+        <h2>Studio Highlights</h2>
+        <ul class="info-list">
+          <li><strong>Interactive Catalog:</strong> Click any set to see duration and pricing.</li>
+          <li><strong>Client Reviews &amp; FAQ:</strong> Read real feedback and quick answers.</li>
+          <li><strong>Tuzla Studio:</strong> Conveniently located in Tuzla, Istanbul.</li>
+        </ul>
+        <a href="gallery.html" class="btn">View All 9 Designs</a>
+      </div>
+
+      <div class="info-box">
+        <h2>Contact &amp; Location</h2>
+        <ul class="info-list">
+          <li><strong>Phone:</strong> 0555 555 55 55</li>
+          <li><strong>Location:</strong> Tuzla, Istanbul</li>
+          <li><strong>Appointments:</strong> Open daily by appointment</li>
+        </ul>
+        <a href="contact.html" class="btn">Book Now</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="designModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal" aria-label="Close modal">&times;</button>
+      <img id="modalImg" src="" alt="">
+      <div class="modal-content">
+        <h3 id="modalTitle"></h3>
+        <div class="meta-row">
+          <span id="modalDuration"></span>
+          <span class="price-tag" id="modalPrice"></span>
+        </div>
+        <p id="modalDesc"></p>
+        <div class="modal-actions">
+          <a href="contact.html" class="btn" id="modalBookBtn">Book This Design</a>
+          <button type="button" class="btn btn-outline" id="modalCloseBtn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Elyes Nail Art Studio • Tuzla, Istanbul</p>
+  </footer>
+
+  <script>
+    const modal = document.getElementById('designModal');
+    const modalImg = document.getElementById('modalImg');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDuration = document.getElementById('modalDuration');
+    const modalPrice = document.getElementById('modalPrice');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalBookBtn = document.getElementById('modalBookBtn');
+
+    document.querySelectorAll('.clickable-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const title = card.dataset.title;
+        modalImg.src = card.dataset.img;
+        modalImg.alt = title;
+        modalTitle.textContent = title;
+        modalDuration.textContent = '⏱ ' + card.dataset.duration;
+        modalPrice.textContent = card.dataset.price;
+        modalDesc.textContent = card.dataset.desc;
+        modalBookBtn.href = 'contact.html?design=' + encodeURIComponent(title);
+        modal.classList.add('active');
+        modal.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    function closeDesignModal() {
+      modal.classList.remove('active');
+      modal.setAttribute('aria-hidden', 'true');
+    }
+
+    document.getElementById('closeModal').addEventListener('click', closeDesignModal);
+    document.getElementById('modalCloseBtn').addEventListener('click', closeDesignModal);
+    modal.addEventListener('click', e => {
+      if (e.target === modal) closeDesignModal();
+    });
+  </script>
+</body>
+</html>
